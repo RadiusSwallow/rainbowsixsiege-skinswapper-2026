@@ -1,0 +1,9 @@
+{
+  "name": "rainbowsixsiege-skinswapper-2026",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node report.js"
+  }
+}
